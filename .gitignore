@@ -1,0 +1,31 @@
+# Environment
+.env
+.envrc
+
+# Python
+__pycache__/
+*.py[codz]
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# Data (large files – download separately)
+data/*.csv
+
+# Vercel
+.vercel/

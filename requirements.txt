@@ -1,0 +1,19 @@
+# Web framework
+fastapi
+uvicorn
+
+# LangChain stack
+langchain
+langchain-openai
+langchain-pinecone
+langchain-core
+langchain-text-splitters
+
+# Vector database
+#pinecone-client
+pinecone
+
+# Data & config
+pandas
+python-dotenv
+pydantic
