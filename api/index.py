@@ -7,7 +7,7 @@ from langchain_openai import ChatOpenAI, OpenAIEmbeddings
 from langchain_pinecone import PineconeVectorStore
 from pinecone import Pinecone as PineconeClient
 
-from config import (
+from api.config import (
     CHAT_MODEL,
     EMBEDDING_DIMENSIONS,
     EMBEDDING_MODEL,
@@ -17,8 +17,8 @@ from config import (
     ADDITION_TO_TOP_K,
     THRESHOLD,
 )
-from models import AnswerResponse, AugmentedPrompt, ContextChunk, QuestionRequest, StatsResponse
-from rag import build_context_block, build_system_prompt, select_context_passages
+from api.models import AnswerResponse, AugmentedPrompt, ContextChunk, QuestionRequest, StatsResponse
+from api.rag import build_context_block, build_system_prompt, select_context_passages
 
 load_dotenv()
 

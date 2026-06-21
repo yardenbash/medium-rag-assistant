@@ -20,7 +20,7 @@ sys.path.insert(0, os.path.dirname(__file__))
 # Load .env
 load_dotenv()
 
-from data_loader import DataLoader  
+from scripts.data_loader import DataLoader  
 
 
 def main():
