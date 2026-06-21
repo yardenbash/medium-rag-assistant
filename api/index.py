@@ -17,7 +17,7 @@ from api.config import (
     ADDITION_TO_TOP_K,
     THRESHOLD,
 )
-from api.models import AnswerResponse, AugmentedPrompt, ContextChunk, QuestionRequest, StatsResponse
+from api.models import AnswerResponse, AugmentedPrompt, ContextChunk, QuestionRequest, RootResponse, StatsResponse
 from api.rag import build_context_block, build_system_prompt, select_context_passages
 
 load_dotenv()
@@ -44,6 +44,20 @@ vector_store = PineconeVectorStore(
 
 # FastAPI app 
 app = FastAPI(title="Medium Article RAG Assistant")
+
+
+@app.get("/", response_model=RootResponse)
+def root():
+    return RootResponse(
+        service="Medium Article RAG Assistant",
+        status="ok",
+        endpoints={
+            "GET /": "this service info",
+            "GET /ping": "health check",
+            "GET /api/stats": "retrieval hyperparameters",
+            "POST /api/prompt": "ask a question about the Medium articles",
+        },
+    )
 
 
 @app.get("/ping")

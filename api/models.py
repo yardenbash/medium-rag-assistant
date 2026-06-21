@@ -28,3 +28,9 @@ class StatsResponse(BaseModel):
     chunk_size: int
     overlap_ratio: float
     top_k: int
+
+
+class RootResponse(BaseModel):
+    service: str
+    status: str
+    endpoints: dict[str, str]
