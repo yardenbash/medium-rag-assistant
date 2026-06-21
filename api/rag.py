@@ -1,6 +1,7 @@
 from typing import List, Tuple
 from langchain_core.documents import Document
-
+#If the user asks for specific facts or fields only, return exactly those 
+#    requested facts or fields and do not add any explanation or extra context.
 _SYSTEM_TEMPLATE = (
     """
     You are a Medium-article assistant that answers questions strictly and only
@@ -24,7 +25,7 @@ _SYSTEM_TEMPLATE = (
 
     Return exactly as many articles as requested, with no duplicates. 
     If the user asks for specific facts or fields only, return exactly those 
-    requested facts or fields and do not add any explanation or extra context.
+    requested facts or fields only.
 
     When choosing between relevant articles, prefer articles with stronger direct evidence 
     in the passage content, rather than relying mainly on broad tags or brief mentions.
